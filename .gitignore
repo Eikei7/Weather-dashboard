@@ -31,3 +31,4 @@ dist-ssr
 .env.production.local
 # Local Netlify folder
 .netlify
+IMPROVEMENTS.md
